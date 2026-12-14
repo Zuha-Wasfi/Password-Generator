@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Password Generator</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>Password Generator</h1>
+    <div class="output-box">
+      <input type="text" id="password" readonly placeholder="Your password will appear here">
+      <button id="copyBtn">📋</button>
+    </div>
+
+    <div class="settings">
+      <label>Password Length: <span id="lengthVal">16</span></label>
+      <input type="range" id="length" min="8" max="32" value="16"/>
+
+      <label><input type="checkbox" id="uppercase" checked> Include Uppercase</label>
+      <label><input type="checkbox" id="lowercase" checked> Include Lowercase</label>
+      <label><input type="checkbox" id="numbers" checked> Include Numbers</label>
+      <label><input type="checkbox" id="symbols" checked> Include Symbols</label>
+    </div>
+
+    <div class="strength">
+      Strength: <span id="strengthText">Good</span>
+      <div id="strengthBar"></div>
+    </div>
+
+    <button id="generateBtn">Generate Password</button>
+
+    <div class="theme-switcher">
+      <label>🎨 Color Theme:</label>
+      <select id="themeSelect">
+        <option value="default">Default</option>
+        <option value="blue">Blue</option>
+        <option value="green">Green</option>
+        <option value="pink">Pink</option>
+        <option value="purple">Purple</option>
+      </select>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
